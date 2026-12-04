@@ -177,6 +177,12 @@ endmodule
 
 
 
+<img width="1916" height="1047" alt="exp 8 2" src="https://github.com/user-attachments/assets/393ca7dd-48e9-4d8d-adcb-734cceb2f2fc" />
+
+
+
+
+
 
 ## Results
 Successfully designed and simulated a Booth Multiplier in Verilog.
